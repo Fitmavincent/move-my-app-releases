@@ -1,7 +1,7 @@
 # Move My App downloads
 
 This public repository contains the official macOS installers for
-[Move My App](https://movemyapp.netlify.app), which moves large app data and
+[Move My App](https://getmovemy.app), which moves large app data and
 developer caches to an external drive and leaves a verified link behind. The
 application source remains in a separate private repository.
 
